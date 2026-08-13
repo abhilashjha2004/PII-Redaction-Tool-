@@ -1,0 +1,29 @@
+document_id,location_type,location_index,text,pii_type,start_offset,end_offset
+doc_1,paragraph,26,"11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India",ADDRESS,19,115
+doc_1,paragraph,27,"201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India",ADDRESS,18,117
+doc_1,paragraph,28,Sarthak Malvadkar,PERSON,16,33
+doc_1,paragraph,28,+ 91 20 4505 3237,PHONE,88,105
+doc_1,paragraph,29,cs.connect@kshinternational.com,EMAIL,8,39
+doc_1,paragraph,48,KSH International Limited,COMPANY,129,154
+doc_1,paragraph,48,"11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India",ADDRESS,262,358
+doc_1,paragraph,48,"201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India",ADDRESS,387,486
+doc_1,paragraph,166,Kushal Subbayya Hegde,PERSON,0,21
+doc_1,paragraph,166,Pushpa Kushal Hegde,PERSON,23,42
+doc_1,paragraph,166,Rajesh Kushal Hegde,PERSON,44,63
+doc_1,paragraph,166,Rohit Kushal Hegde,PERSON,65,83
+doc_1,paragraph,166,Rakhi Girija Shetty,PERSON,85,104
+doc_1,paragraph,166,Dhaulagiri Family Trust,COMPANY,106,129
+doc_1,paragraph,166,Everest Family Trust,COMPANY,131,151
+doc_1,paragraph,166,Makalu Family Trust,COMPANY,153,172
+doc_1,paragraph,166,Broad Family Trust,COMPANY,174,192
+doc_1,paragraph,166,Annapurna Family Trust,COMPANY,194,216
+doc_1,paragraph,166,Kanchenjunga Family Trust,COMPANY,218,243
+doc_1,paragraph,166,Waterloo Industrial Park VI Private Limited,COMPANY,248,291
+doc_1,paragraph,225,Kushal Subbayya Hegde,PERSON,31,52
+doc_1,paragraph,225,Rajesh Kushal Hegde,PERSON,54,73
+doc_1,paragraph,225,Rohit Kushal Hegde,PERSON,75,93
+doc_1,paragraph,225,Rakhi Girija Shetty,PERSON,98,117
+doc_1,paragraph,226,Sandesh Bhagwat,PERSON,30,45
+doc_1,paragraph,226,Amod Joshi,PERSON,52,62
+doc_1,paragraph,226,Sarthak Malvadkar,PERSON,69,86
+doc_1,paragraph,226,Ganesh Prasad,PERSON,119,132

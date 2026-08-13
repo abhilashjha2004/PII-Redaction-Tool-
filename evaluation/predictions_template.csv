@@ -1,0 +1,6 @@
+document_id,location_type,location_index,original_text,predicted_type,replacement_text,start_offset,end_offset
+doc_1,paragraph,0,Rajesh Kumar,PERSON,John Doe,16,28
+doc_1,paragraph,2,developer.test@example.com,EMAIL,john.doe@example.com,21,46
+doc_1,table_cell,table_0_row_1_col_2_para_0,+91 9876543210,PHONE,+91 9123456789,0,14
+doc_1,paragraph,5,Scalar AI Private Limited,COMPANY,Acme Ltd,24,49
+doc_1,paragraph,10,Plot No. 12 Kamala Mills Compound Mumbai 400013,ADDRESS,Office No. 10 Main Street City - 123456 Maharashtra India,42,88

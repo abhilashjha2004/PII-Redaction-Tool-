@@ -1,0 +1,32 @@
+================================================================================
+EVALUATION SAMPLE TEXT FOR ANNOTATION
+================================================================================
+Below is the exact text of the paragraphs selected in evaluation/sample_scope.json.
+Use this file to count character offsets (0-indexed) for all PII instances,
+then fill out evaluation/ground_truth.csv with the correct values.
+
+--- PARAGRAPHS ---
+
+[Paragraph 26]
+Registered Office: 11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India;
+
+[Paragraph 27]
+Corporate Office: 201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India;
+
+[Paragraph 28]
+Contact Person: Sarthak Malvadkar, Company Secretary and Compliance Officer; Telephone: + 91 20 4505 3237;
+
+[Paragraph 29]
+E-mail: cs.connect@kshinternational.com; Website: www.kshinternational.com
+
+[Paragraph 48]
+Unless the context otherwise indicates, all references to “we”, “us”, “our”, “the Company”, and “our Company”, are references to KSH International Limited, a company incorporated on July 30, 1979 under the Companies Act, 1956 and having its Registered Office at 11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune – 410 501, Maharashtra, India and its Corporate Office at 201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune – 411 045, Maharashtra, India.
+
+[Paragraph 166]
+Kushal Subbayya Hegde, Pushpa Kushal Hegde, Rajesh Kushal Hegde, Rohit Kushal Hegde, Rakhi Girija Shetty, Dhaulagiri Family Trust, Everest Family Trust, Makalu Family Trust, Broad Family Trust, Annapurna Family Trust, Kanchenjunga Family Trust and Waterloo Industrial Park VI Private Limited are the Promoters of our Company.
+
+[Paragraph 225]
+Certain of our KMPs including, Kushal Subbayya Hegde, Rajesh Kushal Hegde, Rohit Kushal Hegde and Rakhi Girija Shetty are also our Executive Directors. Hence, litigation against our Executive Directors have not been included under the heading of KMPs to avoid repetition.
+
+[Paragraph 226]
+Certain of our SMs including, Sandesh Bhagwat, CEO, Amod Joshi, CFO, Sarthak Malvadkar, CS and Compliance Officer, and Ganesh Prasad, Technical Director, are also our KMPs. Hence, litigation against our KMPs have not been included under the heading of SMs to avoid repetition.

@@ -1,0 +1,9 @@
+document_id,location_type,location_index,text,pii_type,start_offset,end_offset
+doc_1,paragraph,26,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
+doc_1,paragraph,27,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
+doc_1,paragraph,28,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
+doc_1,paragraph,29,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
+doc_1,paragraph,48,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
+doc_1,paragraph,166,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
+doc_1,paragraph,225,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
+doc_1,paragraph,226,ENTER_PII_TEXT_HERE,ENTER_PII_TYPE_HERE,0,0
